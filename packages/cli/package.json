@@ -39,7 +39,7 @@
   "dependencies": {
     "@lifo-sh/core": "workspace:*",
     "adm-zip": "^0.5.10",
-    "ws": "^8.19.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/adm-zip": "^0.5.5",
